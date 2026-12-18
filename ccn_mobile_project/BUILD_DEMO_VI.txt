@@ -1,0 +1,18 @@
+CO CHAN NHAN MOBILE - ANDROID DEMO SOURCE
+
+Da dong bo app/src/main/assets/public/index.html tu file ONE_FILE.html cua ban.
+AndroidManifest da khoa man hinh ngang; MainActivity chay WebView fullscreen, hardware acceleration va DOM storage.
+Ho so tu si, EXP, vang, thuong tran va Admin duoc giu tu HTML goc. Admin la quyen cuc bo tren thiet bi; khong phai admin server va khong the chong gian lan PvP.
+
+DE BIEN DICH APK DEBUG:
+1. Cai Android Studio, JDK 17 va Android SDK Platform 35.
+2. Mo thu muc ccn_mobile_project trong Android Studio.
+3. Cho Gradle Sync; neu duoc hoi, cai Android Gradle Plugin 8.7.3 va Android Build Tools tu SDK Manager.
+4. Chon Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. File APK: app/build/outputs/apk/debug/app-debug.apk
+
+Ghi chu:
+- Goi nay la source project, khong phai APK da bien dich.
+- HTML goc tai PixiJS va PeerJS tu CDN, can Internet cho cac thu vien nay va PvP.
+- Tien trinh localStorage luu tren thiet bi.
+- Build debug de test; khong phat hanh cong khai khi chua kiem tra ky.

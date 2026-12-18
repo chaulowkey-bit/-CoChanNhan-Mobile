@@ -1,0 +1,19 @@
+{
+  "image": "skill_icons.png",
+  "frameWidth": 48,
+  "frameHeight": 48,
+  "names": [
+    "cuu_trong",
+    "don_thien",
+    "dao_ha",
+    "van_nga",
+    "nghich_luu",
+    "gap_mat",
+    "thien_dao",
+    "tinh_thap",
+    "luu_nguyet",
+    "mong_dao",
+    "tam_an",
+    "dap_thien"
+  ]
+}

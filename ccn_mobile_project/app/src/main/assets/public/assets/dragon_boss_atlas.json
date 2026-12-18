@@ -1,0 +1,19 @@
+{
+  "image": "dragon_boss_atlas.png",
+  "frameWidth": 128,
+  "frameHeight": 128,
+  "animations": {
+    "idle": [
+      0
+    ],
+    "windup": [
+      1
+    ],
+    "roar": [
+      2
+    ],
+    "lunge": [
+      3
+    ]
+  }
+}

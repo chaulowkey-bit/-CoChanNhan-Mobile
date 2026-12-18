@@ -1,0 +1,115 @@
+{
+  "project": "Co Chan Nhan Mobile Edition",
+  "asset_status": "prototype asset pack integrated into game shell; not final commercial art pipeline",
+  "art": {
+    "hero_pixel_atlas": {
+      "file": "hero_pixel_atlas.png",
+      "frames": "4x4",
+      "animations": {
+        "idle": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "run": [
+          4,
+          5,
+          6,
+          7
+        ],
+        "slash": [
+          8,
+          9,
+          10,
+          11
+        ],
+        "special": [
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "cell": [
+        128,
+        128
+      ]
+    },
+    "stage_background": {
+      "file": "stage_moonlit.png",
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "portraits": [
+      "portraits/hero.png",
+      "portraits/rival.png"
+    ],
+    "skill_icon_atlas": {
+      "file": "skill_icons.png",
+      "size": [
+        192,
+        144
+      ],
+      "cell": [
+        48,
+        48
+      ],
+      "names": [
+        "cuu_trong",
+        "don_thien",
+        "dao_ha",
+        "van_nga",
+        "nghich_luu",
+        "gap_mat",
+        "thien_dao",
+        "tinh_thap",
+        "luu_nguyet",
+        "mong_dao",
+        "tam_an",
+        "dap_thien"
+      ]
+    },
+    "concept_boards": "concept/",
+    "extra_stages": [
+      "stage_frost.png",
+      "stage_ember.png",
+      "stage_abyss.png"
+    ],
+    "dragon_boss_atlas": {
+      "file": "dragon_boss_atlas.png",
+      "frames": "4 horizontal",
+      "cell": [
+        128,
+        128
+      ],
+      "animations": {
+        "idle": [
+          0
+        ],
+        "windup": [
+          1
+        ],
+        "roar": [
+          2
+        ],
+        "lunge": [
+          3
+        ]
+      }
+    }
+  },
+  "audio": {
+    "bgm": "audio/cultivation_bgm.ogg",
+    "sfx": [
+      "audio/slash.ogg",
+      "audio/thunder.ogg",
+      "audio/dragon.ogg",
+      "audio/dash.ogg",
+      "audio/hit.ogg"
+    ],
+    "note": "Original synthesized prototype sound assets."
+  }
+}
